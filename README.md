@@ -7,7 +7,7 @@ Developer, CEO & Founder of Nlith Agency. Multi-page static SEO site.
 - 21 pages, sitemap.xml + robots.txt, JSON-LD (WebPage + Person) on every page.
 - Build: `python3 build.py` regenerates all pages from one template + data.
 - Photos: the user's own photos in `assets/images/` — siam-panjabi.webp (hero +
-  about + developer + og:image), siam-checkered.jpg (about), siam-avatar.webp
+  about + developer + og:image), siam-checkered.webp (about), siam-avatar.webp
   (avatar card on About, labelled as his avatar).
 
 ## Honest limits
